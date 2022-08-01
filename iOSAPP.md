@@ -39,10 +39,12 @@ You could download the current release of this iOS app, but for installing and t
 
 
 ## Snapshots
-Main.storyboard
+Main.storyboard<br><br>
+
 <img src="https://github.com/frangam/tizensor/blob/main/iOSAPP/doc/0.png" width="600">
 <br><br>
 
-Running application
+Running application<br><br>
+
 <img src="https://github.com/frangam/tizensor/blob/main/iOSAPP/doc/1.PNG" width="200">
 <img src="https://github.com/frangam/tizensor/blob/main/iOSAPP/doc/2.PNG" width="200">
