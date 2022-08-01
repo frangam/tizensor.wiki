@@ -11,7 +11,7 @@ Download the current release of this C++ library (".a" file extension): [LIBLEMQ
 - To develop for Tizen wearables and use this library, you must to [Download Tizen IDE](https://developer.tizen.org)
 
 ## How to use
-- Create a new [Tizen Native project](https://docs.tizen.org/application/native/)
+- Create a new [Tizen Native application project](https://docs.tizen.org/application/native/tutorials/process/creating-app-project/)
 - Copy [LIBLEMQHTTP.a](https://github.com/frangam/tizensor/releases) file to your project into "lib" folder.
 - Include the path in the project menu: Tizen C++ Linker > Miscellaneous -> Other objects: "${workspace_loc:/${Your_Tizen_Project_Name}/lib/LIBLEMQHTTP.a}"
 
