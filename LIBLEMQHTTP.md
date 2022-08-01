@@ -25,7 +25,7 @@ Download the current release of this C++ library (".a" file extension): [LIBLEMQ
 - Click Scan. This will find your smartwatch for pairing
 - Click on the Connect button, and your watch will be connected to the tool
 
-## How to use the souce code of this proyect
+## How to use the souce code of LIBLEMQHTTP in new Tizen native applications
 - Create a new [Tizen Native application project](https://docs.tizen.org/application/native/tutorials/process/creating-app-project/)
 - Make sure you select the profile Wearable and version 4.0 from a drop-down list and click Next.
 - And ensure you select the Native Application template.
