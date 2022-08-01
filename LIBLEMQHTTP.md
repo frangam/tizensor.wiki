@@ -2,8 +2,6 @@ This is a C++ static library project for wearable devices with Tizen OS to easil
 
 Use this library for [Tizen Native applications](https://docs.tizen.org/application/native/) (C++ projects).
 
-## Release
-Download the current release of this C++ library (".a" file extension): [LIBLEMQHTTP.a](https://github.com/frangam/tizensor/releases)
 
 ## Requirements:
 ### Tizen IDE
