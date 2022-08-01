@@ -29,6 +29,7 @@ This is a Tizen native application project (C++) for wearable devices with Tizen
 - Click Finish.
 
 ## How to use the release application (TPK)
+This project is a [Multipackage application](https://developer.tizen.org/ko/blog/how-create-multi-package-app-tizen?langredirect=1). This project consist of a main launcher ([FrailtyLauncheer](https://github.com/frangam/tizensor/tree/main/SmartwatchAPP/FrailtyLauncher)) and multiple Tizen [service applications](https://github.com/frangam/tizensor/tree/main/SmartwatchAPP/Services) (related with sensors, file management and communication) 
 - Download the current release of this Tizen native application (".tpk" file extension): [SmartwatchAPP.tpk](https://github.com/frangam/tizensor/releases)
 - Now transfer the "SmartwatchAPP.tpk" file to the corresponding directory of Tizen tools:
   - Windows Example: C:\tizen-studio\tools
