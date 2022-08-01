@@ -5,7 +5,7 @@ An integral solution software for researchers want to collect wearable data, bas
 
 ## How to test the integral solution
 - You must [install SmartwatchAPP](https://github.com/frangam/tizensor/wiki/SmartwatchAPP) on a Tizen.
-- You must [install iOSAPP](https://github.com/frangam/tizensor/wiki/SmartwatchAPP) on iOS Device.
+- You must [install iOSAPP](https://github.com/frangam/tizensor/wiki/iOSAPP) on iOS Device.
 - Launch SmartwatchAPP on your watch.
 - Launch iOSAPP on your iPhone.
 - Wait for Connected message on iOSAPP.
