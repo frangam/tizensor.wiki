@@ -1,3 +1,5 @@
+<img src="https://img.shields.io/github/downloads/frangam/tizensor/SmartwatchAPP.tpk"/> 
+
 This is a Tizen native application project (C++) for wearable devices with Tizen OS to easily collecting, transferring and recording data of all its available sensors (accelerometer, gyroscope, heart rate, GPS, step counter, atmospheric pressure, ambient light, linear acceleration and gravity) via Bluetooth ([GATT characteristics](https://web.archive.org/web/20170711062347/https://www.bluetooth.com/specifications/gatt/characteristics) and [GATT services](https://web.archive.org/web/20170711074819/https://www.bluetooth.com/specifications/gatt/services)), HTTP.
 
 
