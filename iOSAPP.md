@@ -1,3 +1,5 @@
+<img src="https://img.shields.io/github/downloads/frangam/tizensor/iOSApp.ipa"/> 
+
 This is a iOS app (written in Swift) for pairing with devices to easily receiving, recording and labelling their data via Bluetooth BLE ([GATT characteristics](https://web.archive.org/web/20170711062347/https://www.bluetooth.com/specifications/gatt/characteristics) and [GATT services](https://web.archive.org/web/20170711074819/https://www.bluetooth.com/specifications/gatt/services)).
 
 ## Release
